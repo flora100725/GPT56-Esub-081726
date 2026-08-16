@@ -1,21 +1,15 @@
 ---
-title: Global Medical Device Regulatory AI
-emoji: ⚕️
-colorFrom: orange
-colorTo: black
+title: FDA Agentic AI System
+emoji: 🚀
+colorFrom: indigo
+colorTo: green
 sdk: streamlit
-sdk_version: 1.48.1
 app_file: app.py
-pinned: false
 ---
 
-# Global Medical Device Regulatory AI
+# Welcome to Streamlit!
 
-Streamlit Space for TFDA / FDA 510(k) / EU MDR regulatory intelligence.
+Edit `/src/streamlit_app.py` to customize this app to your heart's desire. :heart:
 
-## Required Space Secrets
-
-- `GEMINI_API_KEY` or `GOOGLE_API_KEY`
-- `OPENAI_API_KEY`
-
-Do not put API keys in source code.
+If you have any questions, checkout our [documentation](https://docs.streamlit.io) and [community
+forums](https://discuss.streamlit.io).
